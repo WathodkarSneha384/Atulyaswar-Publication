@@ -3,6 +3,7 @@ import drNikhilImage from "../../Asset/Board_Members/Dr. Nikhil Bhagat.jpeg";
 import drSanikaImage from "../../Asset/Board_Members/Dr. Sanika Goregaonkar.jpg";
 import drVilasImage from "../../Asset/Board_Members/Dr. Vilas Jadhav.png";
 import mrAtulKahateImage from "../../Asset/Board_Members/Mr. Atul Kahate.jpeg";
+import mrudulaDadheImage from "../../Asset/Board_Members/Mrudula Dadhe Joshi.png";
 import profSheetalImage from "../../Asset/Board_Members/Prof. Sheetal More.jpg";
 import profSuneeraImage from "../../Asset/Board_Members/Prof. Suneera Kasliwal.jpg";
 import ptVidyadharImage from "../../Asset/Board_Members/Pt. Vidyadhar Vyas.jpg";
@@ -11,6 +12,15 @@ export type BoardMemberSection = {
   title: string;
   paragraphs: string[];
   listItems?: string[];
+};
+
+export type BoardMemberProfileInfo = {
+  designation: string;
+  organisation?: string;
+  address?: string;
+  email?: string;
+  profileUrl?: string;
+  website?: string;
 };
 
 export type BoardMember = {
@@ -23,13 +33,14 @@ export type BoardMember = {
   intro: string;
   sections: BoardMemberSection[];
   awards?: string[];
+  profileInfo?: BoardMemberProfileInfo;
 };
 
 export const boardMembers: BoardMember[] = [
   {
     slug: "pt-vidyadhar-vyas",
     name: "Pt. Vidyadhar Vyas",
-    role: "Editorial Advisor",
+    role: "Advisor and Patron",
     image: ptVidyadharImage,
     details: [
       "Senior Vocalist - Gwalior Gharana",
@@ -61,11 +72,17 @@ export const boardMembers: BoardMember[] = [
       "Dr. Mallikarjun Mansur National Award (2023) from the Dr. Mallikarjun Mansur Memorial National Trust, Dharwad.",
       "Nominated for the Padma Bhushan in 2023.",
     ],
+    profileInfo: {
+      designation: "President, Vyas Sangeet Vidyalaya",
+      address:
+        "Vyas Sangeet Vidyalaya, Ranade Road, Senapati Bapat Marg, Dadar West, Mumbai, Maharashtra 400028",
+      email: "music@vyas.cc",
+    },
   },
   {
     slug: "suneera-kasliwal",
     name: "Prof. Suneera Kasliwal",
-    role: "Editorial Advisor",
+    role: "Advisor and Patron",
     image: profSuneeraImage,
     details: [
       "Senior Artist (Sitar)",
@@ -107,6 +124,12 @@ export const boardMembers: BoardMember[] = [
         ],
       },
     ],
+    profileInfo: {
+      designation: "Ex. Senior Professor",
+      organisation:
+        "Department of Music, Faculty of Music & Fine Arts, University of Delhi, Delhi",
+      email: "suneerakasliwal@yahoo.com",
+    },
   },
   {
     slug: "dr-nikhil-bhagat",
@@ -138,6 +161,13 @@ export const boardMembers: BoardMember[] = [
         ],
       },
     ],
+    profileInfo: {
+      designation: "Associate Professor",
+      address:
+        "Department of Instrumental Music, Faculty of Performing Arts, Banaras Hindu University, Varanasi, Uttar Pradesh 221005",
+      email: "niktabla@bhu.ac.in",
+      profileUrl: "https://bhu.ac.in/Site/FacultyProfile/1_140?FA001418",
+    },
   },
   {
     slug: "sheetal-more",
@@ -178,6 +208,13 @@ export const boardMembers: BoardMember[] = [
       "The \"Maharshi Karve Utkrusta Shikshak Puraskar\" awarded by S.N.D.T. Women's University.",
       "Maharshi Pandit Vishnu Digambar Paluskar Sangeet Ratna Purskar",
     ],
+    profileInfo: {
+      designation: "Head, Department of Music",
+      address:
+        "Department of Music, PGSR Building, Maharshi Karve Vidyavihar, Karve Road, Erandwane, Pune, Maharashtra 411038",
+      email: "smore@musicpune.sndt.in",
+      profileUrl: "https://sndt.ac.in/index.php/musicpune/teaching-faculty",
+    },
   },
   {
     slug: "vilas-jadhav",
@@ -206,6 +243,13 @@ export const boardMembers: BoardMember[] = [
         ],
       },
     ],
+    profileInfo: {
+      designation: "Deputy Librarian",
+      address:
+        "Knowledge Resource Centre, Maharshi Karve Vidyavihar, Karve Road, Erandwane, Pune 411038",
+      email: "vilasjadhav@librarypune.sndt.ac.in",
+      profileUrl: "https://sndt.ac.in/university-library/ul-contact-us.htm",
+    },
   },
   {
     slug: "sanika-goregaonkar",
@@ -214,7 +258,7 @@ export const boardMembers: BoardMember[] = [
     image: drSanikaImage,
     details: [
       "Vocalist - Gwalior Gharana",
-      "Assistant Professor, SNDT Women's University, Pune",
+      "Assistant Professor, Visiting, SNDT Women's University, Pune",
     ],
     intro:
       "Dr. Sanika Goregaonkar is a multifaceted professional who seamlessly bridges the worlds of traditional Indian classical music, academia, and technology.",
@@ -251,6 +295,13 @@ export const boardMembers: BoardMember[] = [
       "Pt. Balkrishnabuwa Ichalkaranjikar Puraskar given by Shreemant Appasaheb Satbhai Pratishthan",
       "Late Nitin Ranade Smruti Puraskar given by Chinchvad Devasthan and Naadbrahma Parivar",
     ],
+    profileInfo: {
+      designation: "Assistant Professor, Visiting",
+      address:
+        "Department of Music, PGSR Building, Maharshi Karve Vidyavihar, Karve Road, Erandwane, Pune, Maharashtra 411038",
+      email: "sanika.g@sndtmusicpune.com",
+      profileUrl: "https://sndtmusicpune.com/faculty.html",
+    },
   },
   {
     slug: "atul-kahate",
@@ -286,6 +337,99 @@ export const boardMembers: BoardMember[] = [
       "Indira Excellence Award",
       "Samajik Krutadnyata Puraskar given by G R Foundation",
     ],
+    profileInfo: {
+      designation: "Software Professional",
+      email: "akahate@gmail.com",
+      profileUrl: "https://despu.edu.in/academics/faculty",
+    },
+  },
+  {
+    slug: "mrudula-dadhe",
+    name: "Prof. Dr. Mrudula Dadhe Joshi",
+    role: "Member Editorial Board",
+    image: mrudulaDadheImage,
+    details: [
+      "Classical and Light Music Vocalist",
+      "Assistant Professor, Department of Music, University of Mumbai",
+    ],
+    intro:
+      "Prof. Dr. Mrudula Dadhe is an eminent vocalist with 40 years of performing experience. She serves as Assistant Professor in the Department of Music, University of Mumbai, and is a classical and light music vocalist, researcher, author, scriptwriter, and music presenter.",
+    sections: [
+      {
+        title: "Training",
+        paragraphs: [
+          "She received systematic training in Hindustani Classical Vocal Music from Shri Dasakkar, Pt. Gajananbua Joshi, S. K. Abhyankar, Dr. Asha Parasnis Joshi and Pt. Madhukarbuwa Joshi. Further musical guidance came from Smt. Yojana Shivanand, Smt. Madhuwanti Dixit and Late Shri Bal Barve.",
+          "She undertook specialised training in Voice Culture and Voice Science from Late Shri Jayant Karandikar, Ahmednagar, and in Urdu pronunciation and Ghazal singing from Late Ustad Iqbal Gill. Her Ph.D. research was guided by Late Dr. Charushila Divekar and Dr. Neera Grover.",
+        ],
+      },
+      {
+        title: "Educational Qualifications",
+        paragraphs: [],
+        listItems: [
+          "B.A. in Psychology",
+          "M.A. in Music",
+          "Ph.D. (Music), S.N.D.T. Women's University, 2009",
+          "Research topic: 'Contribution of Composers in experimentation in Hindi Film Songs.'",
+        ],
+      },
+      {
+        title: "Noteworthy Performances",
+        paragraphs: [
+          "Her first major opportunity came through Smaran Yatra at the World Marathi Conference, 1990, with musical composition and direction by Sudhir Moghe and Anand Modak. Acclaimed stage shows include Swarankan, Akshay Gani, Sarinvar Sari (with Vinayak Joshi), and Omkar Swaroopa (with Suresh Wadkar and Shridhar Phadke).",
+          "She performed classical alaap singing for Sanjay Leela Bhansali's film Devdas, has done playback singing for several films, and appears regularly on Doordarshan and All India Radio. International performances include the BMM Convention in the USA, Dubai, Muscat and Kuwait.",
+        ],
+      },
+      {
+        title: "Professional Projects",
+        paragraphs: [],
+        listItems: [
+          "Wrote and presented 'Tari Asel Geet He', a 13-episode series for All India Radio, Mumbai, on the musical styles of Marathi composers.",
+          "Featured in Nakshatranche Dene, a programme dedicated to composer Shrinivas Khale, on Alpha Marathi.",
+          "Audiobook 'Rahe Na Rahe Hum' is available on the Storytel app in her own voice. She also presents the musical programme based on the book.",
+          "Conceptualised and presents Amarlata (dedicated to Lata Mangeshkar), Sahirnama (dedicated to Sahir Ludhianvi) and Yaad Na Jaaye (dedicated to lyricist Shailendra).",
+          "Invited by renowned composers Laxmikant–Pyarelal and Khayyam to write scripts for their musical programmes.",
+          "Regular music columnist for Loksatta and Maharashtra Times.",
+          "Contributed to reputed publications including Mauj, Akshardhara, Ruturang, Manshakti, Ruperi, Tarangan, Swarpratibha and Drushti Shruti (Digital).",
+        ],
+      },
+      {
+        title: "Teaching Experience",
+        paragraphs: [
+          "She has trained several students in Sugam Sangeet (Light Music), many of whom have gained recognition through various reality shows. She currently guides research scholars pursuing Ph.D. degrees under her supervision.",
+        ],
+      },
+      {
+        title: "Books, Publications and Research",
+        paragraphs: [
+          "She authored Rahe Na Rahe Hum, which has gone through eight editions. The book has been translated into Hindi and is being translated into Gujarati. The Hindi edition is included in the syllabus of Panjab University.",
+          "She also authored Afsana Likh Rahi Hoon, released by Dr. Aruna Dhere. She has presented research papers at national and international conferences, and her literary contributions have been appreciated by Dr. Abhay Bang, Dr. Jabbar Patel and Dr. Aruna Dhere.",
+        ],
+      },
+      {
+        title: "Other Noteworthy Contributions",
+        paragraphs: [
+          "She was appointed as an Honourable Non-Official Member of the State Award Selection Committee by the Directorate of Cultural Affairs, Government of Maharashtra. She actively works towards creating awareness and appreciation of Hindi film music through lectures, performances and writing.",
+        ],
+      },
+    ],
+    awards: [
+      "Anant Fandi Award for the book Rahe Na Rahe Hum.",
+      "Usha Atre Wagh Award by Swaranand Pratishthan, Pune, for her contribution to Light Music.",
+      "Kala Gaurav Award by Chaturang Pratishthan.",
+      "Vocational Excellence Award by Rotary Club, presented by legendary singer Manna Dey.",
+      "Lata Mangeshkar Award by MIT Pune in association with the Mangeshkar family.",
+      "Sangeet Ratna Award by Shiv Parvati Pratishthan, Nashik.",
+      "Recipient of several other awards and honours.",
+    ],
+    profileInfo: {
+      designation: "Assistant Professor",
+      address:
+        "Department of Music, University of Mumbai, 2nd Floor, Sanskrutik Bhavan, Opp. North Gate of University Campus, Hans Bhugra Road, Santacruz (East), Mumbai, 400055",
+      email: "mrudula.joshi@mu.ac.in",
+      profileUrl:
+        "https://mu.ac.in/old/department-of-music.html#1549013984595-98483dec-ad30",
+      website: "https://www.mruduladadhe.com",
+    },
   },
 ];
 

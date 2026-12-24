@@ -79,6 +79,53 @@ export default async function BoardMemberPage({ params }: BoardMemberPageProps) 
             </ul>
           </section>
         ) : null}
+
+        {member.profileInfo ? (
+          <section className="board-profile-section">
+            <h2>Affiliation & Contact</h2>
+            <p>
+              <strong>{member.profileInfo.designation}</strong>
+            </p>
+            {member.profileInfo.organisation ? (
+              <p>{member.profileInfo.organisation}</p>
+            ) : null}
+            {member.profileInfo.address ? <p>{member.profileInfo.address}</p> : null}
+            {member.profileInfo.email ? (
+              <p>
+                Email:{" "}
+                <a className="inline-link" href={`mailto:${member.profileInfo.email}`}>
+                  {member.profileInfo.email}
+                </a>
+              </p>
+            ) : null}
+            {member.profileInfo.profileUrl ? (
+              <p>
+                Profile:{" "}
+                <a
+                  className="inline-link"
+                  href={member.profileInfo.profileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View profile
+                </a>
+              </p>
+            ) : null}
+            {member.profileInfo.website ? (
+              <p>
+                Website:{" "}
+                <a
+                  className="inline-link"
+                  href={member.profileInfo.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {member.profileInfo.website.replace(/^https?:\/\//, "")}
+                </a>
+              </p>
+            ) : null}
+          </section>
+        ) : null}
       </div>
     </JournalShell>
   );

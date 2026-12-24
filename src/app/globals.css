@@ -1596,6 +1596,35 @@ a {
   margin-top: 0.72rem;
 }
 
+.journal-particulars {
+  margin-top: 1.05rem;
+}
+
+.journal-particulars h3 {
+  margin-bottom: 0.55rem;
+}
+
+.journal-particulars-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.journal-particulars-table th,
+.journal-particulars-table td {
+  border: 1px solid #e1d5df;
+  padding: 0.55rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+}
+
+.journal-particulars-table th {
+  width: 34%;
+  background: #f7edf4;
+  color: #6c2458;
+  font-weight: 700;
+}
+
 .about-board-embedded {
   margin-top: 1.1rem;
   padding-top: 1.05rem;
@@ -2280,6 +2309,12 @@ a {
 
 .board-profile-awards {
   background: linear-gradient(180deg, #fff 0%, #fdf8fb 100%);
+}
+
+.contact-address {
+  margin: 0 0 0.7rem;
+  color: #3f2f3a;
+  line-height: 1.55;
 }
 
 .contact-intro {
@@ -3193,7 +3228,7 @@ a {
   }
 
   .top-meta-issn {
-    display: none;
+    justify-items: start;
   }
 
   .header-right {
@@ -3431,6 +3466,22 @@ a {
     min-width: 0;
     overflow-x: auto;
     white-space: nowrap;
+  }
+
+  .journal-particulars-table {
+    display: table;
+    overflow: visible;
+    white-space: normal;
+  }
+
+  .journal-particulars-table th,
+  .journal-particulars-table td {
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .journal-particulars-table th {
+    width: 38%;
   }
 
   .issue-table th,

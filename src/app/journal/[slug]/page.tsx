@@ -53,6 +53,72 @@ async function renderMenuPage(slug: string) {
               enriched by the expertise of eminent scholars and artists who have
               made significant contributions to Indian classical music and academia:
             </p>
+            <div className="journal-particulars">
+              <h3>Journal Particulars</h3>
+              <div className="issue-table-wrap">
+                <table className="journal-particulars-table">
+                  <tbody>
+                    <tr>
+                      <th scope="row">Title</th>
+                      <td>Atulyaswar A peer reviewed, Indian Music Journal</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Frequency of publication</th>
+                      <td>Yearly Twice</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">ISSN</th>
+                      <td>In Process</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Languages</th>
+                      <td>English, Hindi, Marathi</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Journal Starting Year</th>
+                      <td>2026</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Format of Publication</th>
+                      <td>Online only</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Subject</th>
+                      <td>
+                        Indian Music, Percussion, Instrumental Music, Music and
+                        Interdisciplinary
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Publisher Details &amp; Address</th>
+                      <td>
+                        Atulyaswar Publication - 14/2, Atulyaswar Musicals, Shinde
+                        Nagar, Bavdhan, Pune, 411021
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Email</th>
+                      <td>
+                        <a
+                          className="inline-link"
+                          href="mailto:atulyaswarpublication@gmail.com"
+                        >
+                          atulyaswarpublication@gmail.com
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Phone No</th>
+                      <td>
+                        <a className="inline-link" href="tel:+919765556076">
+                          +91 9765556076
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
             <div className="about-board-embedded">
               <BoardMembersList />
             </div>
@@ -251,6 +317,10 @@ async function renderMenuPage(slug: string) {
     return (
       <>
         <h2 className="menu-page-title">Contact Us</h2>
+        <p className="contact-address">
+          <strong>Publisher Address:</strong> 14/2, Atulyaswar Musicals, Shinde
+          Nagar, Bavdhan, Pune, 411021
+        </p>
         <p className="contact-intro">
           Reach out to us for assistance with the following:
         </p>
